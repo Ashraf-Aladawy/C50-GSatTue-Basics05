@@ -9,10 +9,18 @@
             (outside the class). What happens, and why?*/
 
             Book book = new Book();
-             //Console.WriteLine(book.password);
+            //Console.WriteLine(book.password);
             // a compile error because the password field is private and can't be accessed from outside the Book class.
             // but can only be accessed inside the class.
 
+            #endregion
+
+            #region Question 2
+            /*Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
+            Why?*/
+
+            Console.WriteLine(book.copiesInStock);
+            // it compiles because the copiesInStock field is internal and can be accessed from the same project.
             #endregion
         }
     }
