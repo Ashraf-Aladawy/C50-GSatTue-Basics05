@@ -67,9 +67,22 @@ namespace Assignment_4
             /*Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
             print the result*/
 
-            string genreText = "Science";
-            Genre genreValue = Enum.Parse<Genre>(genreText);
-            Console.WriteLine(genreValue);
+            //string genreText = "Science";
+            //Genre genreValue = Enum.Parse<Genre>(genreText);
+            //Console.WriteLine(genreValue);
+            #endregion
+
+            #region Question 9
+            /*Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
+           attempt the conversion. Print "Unknown genre" if it fails.*/
+
+            string genreText = "Mystery";
+            bool isValid=Enum.TryParse<Genre>(genreText, out Genre genreValue);
+
+            if (!isValid)
+            {
+                Console.WriteLine("Unknown genre");
+            }
             #endregion
         }
     }
