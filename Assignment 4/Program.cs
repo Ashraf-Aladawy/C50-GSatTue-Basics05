@@ -4,7 +4,16 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region Question 1
+            /*Add a private string password = "secret"; field to a Book class. Try to print it from Main
+            (outside the class). What happens, and why?*/
+
+            Book book = new Book();
+             //Console.WriteLine(book.password);
+            // a compile error because the password field is private and can't be accessed from outside the Book class.
+            // but can only be accessed inside the class.
+
+            #endregion
         }
     }
 }
