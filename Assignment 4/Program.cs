@@ -1,4 +1,6 @@
-﻿namespace Assignment_4
+﻿using Assignment_4.Enums;
+
+namespace Assignment_4
 {
     internal class Program
     {
@@ -26,8 +28,16 @@
             #region Question 3
             //Add a public string Title; field to Book. Set it and print it from Main.
 
-            book.title = "C#";
-            Console.WriteLine(book.title);
+            //book.title = "C#";
+            //Console.WriteLine(book.title);
+            #endregion
+
+            #region Question 4
+            /*Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+            assign it Genre.Science, and print it.*/
+
+            book.bookGenre = Genre.Science;
+            Console.WriteLine(book.bookGenre);
             #endregion
         }
     }
